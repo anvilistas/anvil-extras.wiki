@@ -34,4 +34,9 @@
     * Force push the main branch to the production master branch
     * Force push the main branch to the production published branch
     * Push the new tag to the production repo
+1. Create a new release at Gitub
+    * Visit the [github releases](https://github.com/anvilistas/anvil-extras/releases) page
+    * Click 'Draft a new release'
+    * Copy the content from CHANGELOG.md for the new release into the description
+    * Click 'Publish Release'
 1. Announce on Users Forum!
