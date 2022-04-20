@@ -1,3 +1,3 @@
-This wiki holds documentation for the management and development process for the repo.
+This wiki holds documentation for the project's management and development processes.
 
 User documentation is at [readthedocs](https://anvil-extras.readthedocs.io/en/latest/).
