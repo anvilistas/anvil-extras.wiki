@@ -21,6 +21,10 @@
     ```
     bumpversion <patch|minor|major>
     ```
+    This will:
+    * Update the `__version__` variable in all files
+    * Commit those changes
+    * Create a new tag on the new commit
 1. Push to github
    ```
     git push github
