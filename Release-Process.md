@@ -30,4 +30,8 @@
     git push github
     git push github --tags
     ```
+    The github actions setup in this project will then:
+    * Force push the main branch to the production master branch
+    * Force push the main branch to the production published branch
+    * Push the new tag to the production repo
 1. Announce on Users Forum!
