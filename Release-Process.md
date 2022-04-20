@@ -1,8 +1,29 @@
 # Check list for new release:
 
-1. Bump the version in `axelrod/version.py`
-2. Update CHANGES.md (also include the overall changes diff url).
-3. Tag
-4. Push to github
-5. Create release on github
-5. Push to pypi (`python setup.py sdist bdist_wheel upload`)
+## Setup
+* You'll need to have a local copy of [bump2version](https://github.com/c4urself/bump2version) installed - that's probably best done using [pipx](https://github.com/pypa/pipx)
+
+## Process
+1. Checkout the main branch and ensure it's up to date
+    ```
+    git checkout main
+    git pull
+    ```
+1. Prep CHANGELOG.md
+    * Consider the unreleased entries to determine the 'bump' level of this release ('patch', 'minor' or 'major')
+    * Change the 'Unreleased' heading to the new version details and save
+1. Commit the change
+    ```
+    git add .
+    git commit -m "Prep changelog for new release"
+    ```
+1. Bump the version
+    ```
+    bumpversion <patch|minor|major>
+    ```
+1. Push to github
+   ```
+    git push github
+    git push github --tags
+    ```
+1. Announce on Users Forum!
