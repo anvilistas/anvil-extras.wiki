@@ -2,9 +2,9 @@
 
 ## Setup
 * You'll need to have a local copy of [bump2version](https://github.com/c4urself/bump2version) installed - that's probably best done using [pipx](https://github.com/pypa/pipx):
-    ```bash
-    pipx install bump2version
-    ```
+```bash
+pipx install bump2version
+```
 
 ## Process
 1. Checkout the main branch and ensure it's up to date
