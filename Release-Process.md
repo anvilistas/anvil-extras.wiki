@@ -6,6 +6,8 @@
 pipx install bump2version
 ```
 
+Your git installation also needs to be at least v2.4.
+
 ## Process
 1. Checkout the main branch and ensure it's up to date
     ```bash
