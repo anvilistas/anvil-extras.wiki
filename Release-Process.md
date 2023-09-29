@@ -30,9 +30,13 @@ pipx install bump2version
     * Create a new tag on the new commit
 1. Push to github
    ```bash
-    git push github
-    git push github --tags
+    git push --atomic <remote> main <tag>
     ```
+    e.g. If your remote repo for github is named 'origin' and you had just bumped to version 2.3.1, you would use:
+    
+    ```bash
+    git push --atomic origin main v2.3.1
+    ```     
     The github actions setup in this project will then:
     * Force push the main branch to the production master branch
     * Force push the main branch to the production published branch
