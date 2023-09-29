@@ -1,11 +1,14 @@
 # Check list for new release:
 
 ## Setup
-* You'll need to have a local copy of [bump2version](https://github.com/c4urself/bump2version) installed - that's probably best done using [pipx](https://github.com/pypa/pipx)
+* You'll need to have a local copy of [bump2version](https://github.com/c4urself/bump2version) installed - that's probably best done using [pipx](https://github.com/pypa/pipx):
+    ```bash
+    pipx install bump2version
+    ```
 
 ## Process
 1. Checkout the main branch and ensure it's up to date
-    ```
+    ```bash
     git checkout main
     git pull
     ```
@@ -13,12 +16,12 @@
     * Consider the unreleased entries to determine the 'bump' level of this release ('patch', 'minor' or 'major')
     * Change the 'Unreleased' heading to the new version details and save
 1. Commit the change
-    ```
+    ```bash
     git add .
     git commit -m "Prep changelog for new release"
     ```
 1. Bump the version
-    ```
+    ```bash
     bumpversion <patch|minor|major>
     ```
     This will:
@@ -26,7 +29,7 @@
     * Commit those changes
     * Create a new tag on the new commit
 1. Push to github
-   ```
+   ```bash
     git push github
     git push github --tags
     ```
