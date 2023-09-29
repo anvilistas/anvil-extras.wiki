@@ -43,4 +43,5 @@ pipx install bump2version
     * Copy the content from CHANGELOG.md for the new release into the description
     * Click 'Publish Release'
 1. Announce on Users Forum!
+   
    We tend to make a new forum post for any major or minor release, but add to the relevant one of those for any patch release.
